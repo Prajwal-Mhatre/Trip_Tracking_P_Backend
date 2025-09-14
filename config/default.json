@@ -1,0 +1,10 @@
+{
+    "port": 5000,
+    "sessionSecret": "sessionSecretCode",
+    "mongoURI": "mongodb://localhost:27017/vendorapi-db?authSource=admin",
+    "jwtSecret": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "cdnUrl": "http://localhost:7000/cdnurl",
+    "mapApiUrl": "https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyC0Q1ULQ5GKRKvi0QxX3r68NcIWl_hFiBk&components=components=country:IN|postal_code"
+
+  }
+   

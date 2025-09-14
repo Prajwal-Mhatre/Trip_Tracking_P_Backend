@@ -1,0 +1,12 @@
+{
+    "port": 5000,
+    "sessionSecret": "sessionSecretCode",
+    "mongoURI": "mongodb://localhost:27017/tribal-healthnovoapi-db?authSource=admin",
+    "jwtSecret": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "cdnUrl": "http://localhost:7000/cdnurl",
+    "mapApiUrl": "https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyC0Q1ULQ5GKRKvi0QxX3r68NcIWl_hFiBk&components=components=country:IN|postal_code", 
+    "sasmiraLabUrl": "https://livehealth.solutions",
+    "sasmiraLabToken":"8862c370-09ef-11eb-841c-02524da836c8",
+    "simiraWalletUrl": "https://crelio.solutions"
+  }
+   

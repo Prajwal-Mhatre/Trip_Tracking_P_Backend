@@ -1,0 +1,28 @@
+{
+  "name": "vendor-api",
+  "version": "1.0.0",
+  "description": "vendor healthnovo api",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon vendor-api"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.5.0",
+    "config": "^3.3.9",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "csvtojson": "^2.0.10",
+    "express": "^4.18.2",
+    "express-validator": "^5.3.1",
+    "json2csv": "^6.0.0-alpha.2",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.29.4",
+    "mongoose": "^7.5.1",
+    "multer": "^1.4.2",
+    "nodemon": "^3.0.1",
+    "request": "^2.88.2"
+  }
+}
